@@ -1,0 +1,38 @@
+http://localhost:5173/
+
+
+ok wait.give a hotel review web-app  that contains
+
+  user-id,name,email,password,roleid
+
+  hotels- id, hotelname, location, 
+
+ reviews-id,user_id,hotel_id,rating(1-5)
+
+role- id ,name
+
+
+
+
+
+lets work fullstack  website of hotel review web-app  using node.js and express as backend and also that contains
+
+user-id,name,email,password,roleid
+
+hotels- id, hotelname, location,
+
+reviews-id,user_id,hotel_id,rating(1-5)
+
+role- id ,name
+as postgre?
+
+
+
+
+
+
+Error loading webview: Error: Could not register service worker: InvalidStateError: Failed to register a ServiceWorker: The document is in an invalid state..
+
+
+
+cd "C:\Users\Life\Desktop\IE\project\new hotel review\frontend"

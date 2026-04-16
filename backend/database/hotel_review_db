@@ -1,0 +1,22 @@
+-- Create Hotels Table
+CREATE TABLE hotels (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    location VARCHAR(100) NOT NULL,
+    price_range INTEGER CHECK (price_range >= 1 AND price_range <= 5)
+);
+
+-- Create Reviews Table
+CREATE TABLE reviews (
+    id SERIAL PRIMARY KEY,
+    hotel_id INTEGER REFERENCES hotels(id),
+    name VARCHAR(50) NOT NULL,
+    review TEXT NOT NULL,
+    rating INTEGER CHECK (rating >= 1 AND rating <= 5)
+);
+
+-- Insert Dummy Data
+INSERT INTO hotels (name, location, price_range) VALUES 
+('Grand Budapest', 'Hungary', 5),
+('Hilton Garden', 'New York', 4),
+('Cozy Motel', 'Texas', 2);
